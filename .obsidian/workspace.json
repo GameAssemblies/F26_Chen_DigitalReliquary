@@ -27,16 +27,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "weekly-log/week-8.md",
+                "file": "weekly-log/week-9.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "week-8"
+              "title": "week-9"
+            }
+          },
+          {
+            "id": "6df85804d29a9a82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "weekly-log/week-10.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week-10"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -203,24 +217,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "53d701c66436fed6",
+  "active": "6df85804d29a9a82",
   "lastOpenFiles": [
-    "weekly-log/week-5.md",
+    "Images/transform1_labels_on.png",
+    "Images/transform1_labels_off.png",
+    "Images/ring_out.png",
+    "Images/program_out_labels_on.png",
+    "Images/program_out_labels_off.png",
+    "Images/labels_top.png",
+    "Images/labels_over.png",
+    "Images/constellation.png",
+    "weekly-log/week-9.md",
+    "weekly-log/week-10.md",
+    "Images/Screenshot 2026-11-04 at 10.57.40 AM.png",
     "weekly-log/week-8.md",
-    "Images/Screenshot 2026-10-21 at 5.55.27 PM.png",
     "weekly-log/week-7.md",
+    "weekly-log/week-5.md",
+    "Images/Screenshot 2026-10-21 at 5.55.27 PM.png",
     "Images/documentation_assets/05_current_rune_integration.png",
-    "Images/documentation_assets/04_ai_manifestation_integration.png",
-    "Images/documentation_assets/03_generated_rune_b.png",
-    "Images/documentation_assets/02_generated_rune_a.png",
-    "Images/documentation_assets/01_deepening_feedback.png",
     "Images/documentation_assets",
     "weekly-log/week-6.md",
     "weekly-log/week-4.md",
-    "Images/01_td_workspace.png",
-    "Images/02_final_artwork 1.png",
-    "Images/04_gesture_preview.png",
-    "Images/03_ai_source.png",
     "Images/Week_5_GenPT_Progress_2026-09-30.md",
     "README.md",
     "doc/Research Question.md",

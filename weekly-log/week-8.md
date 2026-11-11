@@ -1,5 +1,6 @@
 
 ## Weekly Progress — October 2026
+**Session period:** October 16–22, 2026  
 
 ![](../Images/Screenshot%202026-10-21%20at%205.55.27%20PM.png)
 
