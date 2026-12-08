@@ -24,7 +24,7 @@ The first diagram turns the pipeline into a circle you can read from the centre 
 - **Four steps** run around the outside: 1. The body offers a gesture. 2. The rite judges if it is held long enough. 3. A voice awakens, on the beat. 4. Light answers: a star is lit in the circle.
 - **Footer:** "Eleven voices sleep until the body earns them. Leave, and they return to silence, last to first."
 
-![](../Images/ritual_engine_circle_diagram.png)
+
 
 *The circular diagram of the Ritual Engine.*
 
