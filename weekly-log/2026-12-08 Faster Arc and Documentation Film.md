@@ -1,7 +1,7 @@
 # Ritual Engine — weekly log, 1–8 December 2026
 
 ## Weekly Progress — December 2026
-**Session period:** December 1 (evening) – December 8, 2026  
+**Session period:** December 8 – December 8, 2026  
 **Project:** Ritual Engine  
 **Final version:** `Ritual_Engine_MediaPipe_11Control_2026-11-11.45_Grok.toe` (saved December 1, 10:30 PM ET)
 
