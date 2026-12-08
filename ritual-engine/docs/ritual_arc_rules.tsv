@@ -1,0 +1,12 @@
+stem	feature	stage	threshold	hold_s	off_hold_s	quant_beats	fade_in_s	fade_out_s	decay_delay_s
+RE_11_Atmosphere	presence	1	0.5	2	0	4	8	16	28
+RE_10_Texture	locomotion	1	0.06	10	60	4	6	12	24
+RE_07_Choir_Bass	pose_count	2	2	8	45	8	8	12	20
+RE_09_Choir_Base	group_closeness	2	0.6	8	45	8	8	12	18
+RE_08_Choir_Pad	arm_span	2	0.65	4	45	8	8	12	16
+RE_01_Kick	torso_rhythm	3	0.5	6	18	4	4	10	12
+RE_02_Sub	leg_speed	3	0.16	6	18	4	6	12	10
+RE_06_Melodic_Bass	body_proximity	3	0.65	12	24	4	6	12	8
+RE_03_Hats	right_hand_speed	3	0.35	2	12	1	2	8	6
+RE_04_Bell	left_hand_held	3	0.5	0.8	12	0.5	2	8	4
+RE_05_Grime_Lead	head_beat_lock	4	0.62	6.956521739130435	13.91304347826087	4	8	14	0

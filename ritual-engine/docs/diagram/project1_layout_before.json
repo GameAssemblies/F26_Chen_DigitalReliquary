@@ -1,0 +1,4026 @@
+{
+  "count": 89,
+  "edge_count": 79,
+  "ops": [
+    {
+      "name": "end",
+      "path": "/project1/end",
+      "OPType": "nullTOP",
+      "family": "TOP",
+      "nodeX": 1470,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/nan_guard",
+          "fromName": "nan_guard"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/math3",
+          "toName": "math3"
+        },
+        {
+          "i": 0,
+          "to": "/project1/comp1",
+          "toName": "comp1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "pos",
+      "path": "/project1/pos",
+      "OPType": "nullTOP",
+      "family": "TOP",
+      "nodeX": 2730,
+      "nodeY": -150,
+      "nodeWidth": 130,
+      "nodeHeight": 105,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/switch3",
+          "fromName": "switch3"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "add1",
+      "path": "/project1/add1",
+      "OPType": "addSOP",
+      "family": "SOP",
+      "nodeX": 0,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3400000035762787,
+        0.5,
+        0.550000011920929
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/convert1",
+          "toName": "convert1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "add2",
+      "path": "/project1/add2",
+      "OPType": "addTOP",
+      "family": "TOP",
+      "nodeX": 1840,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 72,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/blur1",
+          "fromName": "blur1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/ritual_ring_mix",
+          "fromName": "ritual_ring_mix"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/bloom1",
+          "toName": "bloom1"
+        },
+        {
+          "i": 0,
+          "to": "/project1/add3",
+          "toName": "add3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "add3",
+      "path": "/project1/add3",
+      "OPType": "addTOP",
+      "family": "TOP",
+      "nodeX": 2470,
+      "nodeY": -770,
+      "nodeWidth": 166,
+      "nodeHeight": 92,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/add2",
+          "fromName": "add2"
+        },
+        {
+          "i": 1,
+          "from": "/project1/rgbaDelay1",
+          "fromName": "rgbaDelay1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/feedback",
+          "toName": "feedback"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "cam1",
+      "path": "/project1/cam1",
+      "OPType": "cameraCOMP",
+      "family": "COMP",
+      "nodeX": 420,
+      "nodeY": -940,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.3400000035762787,
+        0.5,
+        0.550000011920929
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "geo1",
+      "path": "/project1/geo1",
+      "OPType": "geometryCOMP",
+      "family": "COMP",
+      "nodeX": 420,
+      "nodeY": -750,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.3400000035762787,
+        0.5,
+        0.550000011920929
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/convert1",
+          "fromName": "convert1"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "lfo1",
+      "path": "/project1/lfo1",
+      "OPType": "lfoCHOP",
+      "family": "CHOP",
+      "nodeX": 1400,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch4",
+          "toName": "switch4"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "TDMCP",
+      "path": "/project1/TDMCP",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": 950,
+      "nodeY": 900,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.764723002910614,
+        0.6598730087280273,
+        0.4873720109462738
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": true,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "bloom",
+      "path": "/project1/bloom",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": 2890,
+      "nodeY": -750,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/feedback",
+          "fromName": "feedback"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/lumablur2",
+          "toName": "lumablur2"
+        },
+        {
+          "i": 0,
+          "to": "/project1/ramp5",
+          "toName": "ramp5"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "blur1",
+      "path": "/project1/blur1",
+      "OPType": "blurTOP",
+      "family": "TOP",
+      "nodeX": 1630,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/rgbaDelay",
+          "fromName": "rgbaDelay"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/add2",
+          "toName": "add2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "comp1",
+      "path": "/project1/comp1",
+      "OPType": "compositeTOP",
+      "family": "TOP",
+      "nodeX": 2100,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/end",
+          "fromName": "end"
+        },
+        {
+          "i": 1,
+          "from": "/project1/math2",
+          "fromName": "math2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch1",
+          "toName": "switch1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "comp2",
+      "path": "/project1/comp2",
+      "OPType": "compositeTOP",
+      "family": "TOP",
+      "nodeX": 1050,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/level4",
+          "fromName": "level4"
+        },
+        {
+          "i": 1,
+          "from": "/project1/level5",
+          "fromName": "level5"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch5",
+          "toName": "switch5"
+        },
+        {
+          "i": 0,
+          "to": "/project1/tex3d1",
+          "toName": "tex3d1"
+        },
+        {
+          "i": 0,
+          "to": "/project1/ramp4",
+          "toName": "ramp4"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "hold1",
+      "path": "/project1/hold1",
+      "OPType": "holdCHOP",
+      "family": "CHOP",
+      "nodeX": 630,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/noise1",
+          "fromName": "noise1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/select2",
+          "fromName": "select2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/select1",
+          "toName": "select1"
+        },
+        {
+          "i": 0,
+          "to": "/project1/null2",
+          "toName": "null2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "math1",
+      "path": "/project1/math1",
+      "OPType": "mathCHOP",
+      "family": "CHOP",
+      "nodeX": 1260,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/select1",
+          "fromName": "select1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/speed1",
+          "toName": "speed1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "math2",
+      "path": "/project1/math2",
+      "OPType": "mathTOP",
+      "family": "TOP",
+      "nodeX": 1890,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/math3",
+          "fromName": "math3"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/comp1",
+          "toName": "comp1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "math3",
+      "path": "/project1/math3",
+      "OPType": "mathTOP",
+      "family": "TOP",
+      "nodeX": 1680,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/end",
+          "fromName": "end"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/math2",
+          "toName": "math2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": true,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "null1",
+      "path": "/project1/null1",
+      "OPType": "nullCHOP",
+      "family": "CHOP",
+      "nodeX": 1890,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/rotation_speed",
+          "fromName": "rotation_speed"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "null2",
+      "path": "/project1/null2",
+      "OPType": "nullCHOP",
+      "family": "CHOP",
+      "nodeX": 840,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/hold1",
+          "fromName": "hold1"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "null3",
+      "path": "/project1/null3",
+      "OPType": "nullCHOP",
+      "family": "CHOP",
+      "nodeX": 630,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/count1",
+          "fromName": "count1"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "null4",
+      "path": "/project1/null4",
+      "OPType": "nullTOP",
+      "family": "TOP",
+      "nodeX": 420,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/displace3",
+          "fromName": "displace3"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/nan_guard",
+          "toName": "nan_guard"
+        },
+        {
+          "i": 0,
+          "to": "/project1/feedback1",
+          "toName": "feedback1"
+        },
+        {
+          "i": 0,
+          "to": "/project1/level3",
+          "toName": "level3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "over1",
+      "path": "/project1/over1",
+      "OPType": "overTOP",
+      "family": "TOP",
+      "nodeX": 840,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/feedback1",
+          "fromName": "feedback1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/level3",
+          "fromName": "level3"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/pointtransform1",
+          "toName": "pointtransform1"
+        },
+        {
+          "i": 0,
+          "to": "/project1/noise3",
+          "toName": "noise3"
+        },
+        {
+          "i": 0,
+          "to": "/project1/noise3",
+          "toName": "noise3"
+        },
+        {
+          "i": 0,
+          "to": "/project1/noise2",
+          "toName": "noise2"
+        },
+        {
+          "i": 0,
+          "to": "/project1/noise2",
+          "toName": "noise2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ramp3",
+      "path": "/project1/ramp3",
+      "OPType": "rampTOP",
+      "family": "TOP",
+      "nodeX": 2380,
+      "nodeY": -340,
+      "nodeWidth": 130,
+      "nodeHeight": 105,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [
+        "ramp3_keys"
+      ],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/switch1",
+          "fromName": "switch1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch3",
+          "toName": "switch3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ramp4",
+      "path": "/project1/ramp4",
+      "OPType": "rampTOP",
+      "family": "TOP",
+      "nodeX": 1470,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [
+        "ramp4_keys"
+      ],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/comp2",
+          "fromName": "comp2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/tima1",
+          "toName": "tima1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ramp5",
+      "path": "/project1/ramp5",
+      "OPType": "rampTOP",
+      "family": "TOP",
+      "nodeX": 0,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [
+        "ramp5_keys"
+      ],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/bloom",
+          "fromName": "bloom"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/lumablur2",
+          "toName": "lumablur2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "tima1",
+      "path": "/project1/tima1",
+      "OPType": "timemachineTOP",
+      "family": "TOP",
+      "nodeX": 1680,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/tex3d1",
+          "fromName": "tex3d1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/ramp4",
+          "fromName": "ramp4"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch5",
+          "toName": "switch5"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "bloom1",
+      "path": "/project1/bloom1",
+      "OPType": "bloomTOP",
+      "family": "TOP",
+      "nodeX": 2050,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/add2",
+          "fromName": "add2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/rgbaDelay1",
+          "toName": "rgbaDelay1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "count1",
+      "path": "/project1/count1",
+      "OPType": "countCHOP",
+      "family": "CHOP",
+      "nodeX": 420,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/select58",
+          "fromName": "select58"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/null3",
+          "toName": "null3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level1",
+      "path": "/project1/level1",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 1260,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/pointtransform1",
+          "fromName": "pointtransform1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/nan_guard",
+          "toName": "nan_guard"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level2",
+      "path": "/project1/level2",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 1210,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/feedback2",
+          "fromName": "feedback2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/rgbaDelay",
+          "toName": "rgbaDelay"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level3",
+      "path": "/project1/level3",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 475,
+      "nodeY": -425,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/null4",
+          "fromName": "null4"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/over1",
+          "toName": "over1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level4",
+      "path": "/project1/level4",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 420,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 72,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/lumablur2",
+          "fromName": "lumablur2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/noise4",
+          "toName": "noise4"
+        },
+        {
+          "i": 0,
+          "to": "/project1/comp2",
+          "toName": "comp2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level5",
+      "path": "/project1/level5",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 840,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/noise4",
+          "fromName": "noise4"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/comp2",
+          "toName": "comp2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level7",
+      "path": "/project1/level7",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 2310,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/lookup1",
+          "fromName": "lookup1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/level10",
+          "toName": "level10"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "noise1",
+      "path": "/project1/noise1",
+      "OPType": "noiseCHOP",
+      "family": "CHOP",
+      "nodeX": 210,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/hold1",
+          "toName": "hold1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "noise2",
+      "path": "/project1/noise2",
+      "OPType": "noiseTOP",
+      "family": "TOP",
+      "nodeX": 900,
+      "nodeY": -425,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/over1",
+          "fromName": "over1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/over1",
+          "fromName": "over1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/pointtransform1",
+          "toName": "pointtransform1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "noise3",
+      "path": "/project1/noise3",
+      "OPType": "noiseTOP",
+      "family": "TOP",
+      "nodeX": 1050,
+      "nodeY": -490,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/over1",
+          "fromName": "over1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/over1",
+          "fromName": "over1"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "noise4",
+      "path": "/project1/noise4",
+      "OPType": "noiseTOP",
+      "family": "TOP",
+      "nodeX": 630,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/level4",
+          "fromName": "level4"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/level5",
+          "toName": "level5"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "noise8",
+      "path": "/project1/noise8",
+      "OPType": "noiseTOP",
+      "family": "TOP",
+      "nodeX": 0,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/displace3",
+          "toName": "displace3"
+        },
+        {
+          "i": 0,
+          "to": "/project1/displace3",
+          "toName": "displace3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "speed1",
+      "path": "/project1/speed1",
+      "OPType": "speedCHOP",
+      "family": "CHOP",
+      "nodeX": 1470,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/math1",
+          "fromName": "math1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/rotation_speed",
+          "toName": "rotation_speed"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "tex3d1",
+      "path": "/project1/tex3d1",
+      "OPType": "texture3dTOP",
+      "family": "TOP",
+      "nodeX": 1260,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.05000000074505806,
+        0.20000000298023224,
+        0.5
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/comp2",
+          "fromName": "comp2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/tima1",
+          "toName": "tima1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "level10",
+      "path": "/project1/level10",
+      "OPType": "levelTOP",
+      "family": "TOP",
+      "nodeX": 2520,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/level7",
+          "fromName": "level7"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/ritual_labels_switch",
+          "toName": "ritual_labels_switch"
+        },
+        {
+          "i": 0,
+          "to": "/project1/ritual_labels_over",
+          "toName": "ritual_labels_over"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "lookup1",
+      "path": "/project1/lookup1",
+      "OPType": "lookupTOP",
+      "family": "TOP",
+      "nodeX": 2100,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/switch5",
+          "fromName": "switch5"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/level7",
+          "toName": "level7"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": true,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "render1",
+      "path": "/project1/render1",
+      "OPType": "renderTOP",
+      "family": "TOP",
+      "nodeX": 650,
+      "nodeY": -725,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3400000035762787,
+        0.5,
+        0.550000011920929
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/ritual_particle_fit",
+          "toName": "ritual_particle_fit"
+        }
+      ],
+      "viewer": true,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "select1",
+      "path": "/project1/select1",
+      "OPType": "selectCHOP",
+      "family": "CHOP",
+      "nodeX": 1050,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/hold1",
+          "fromName": "hold1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/math1",
+          "toName": "math1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "select2",
+      "path": "/project1/select2",
+      "OPType": "selectCHOP",
+      "family": "CHOP",
+      "nodeX": 420,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/hold1",
+          "toName": "hold1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "select3",
+      "path": "/project1/select3",
+      "OPType": "selectCHOP",
+      "family": "CHOP",
+      "nodeX": 0,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "switch1",
+      "path": "/project1/switch1",
+      "OPType": "switchTOP",
+      "family": "TOP",
+      "nodeX": 2310,
+      "nodeY": -150,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/comp1",
+          "fromName": "comp1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/select60",
+          "fromName": "select60"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch3",
+          "toName": "switch3"
+        },
+        {
+          "i": 0,
+          "to": "/project1/ramp3",
+          "toName": "ramp3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "switch3",
+      "path": "/project1/switch3",
+      "OPType": "switchTOP",
+      "family": "TOP",
+      "nodeX": 2520,
+      "nodeY": -150,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/switch1",
+          "fromName": "switch1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/ramp3",
+          "fromName": "ramp3"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/pos",
+          "toName": "pos"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "switch4",
+      "path": "/project1/switch4",
+      "OPType": "switchCHOP",
+      "family": "CHOP",
+      "nodeX": 1820,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/lfo1",
+          "fromName": "lfo1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/constant2",
+          "fromName": "constant2"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "switch5",
+      "path": "/project1/switch5",
+      "OPType": "switchTOP",
+      "family": "TOP",
+      "nodeX": 1890,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/comp2",
+          "fromName": "comp2"
+        },
+        {
+          "i": 1,
+          "from": "/project1/tima1",
+          "fromName": "tima1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/lookup1",
+          "toName": "lookup1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "convert1",
+      "path": "/project1/convert1",
+      "OPType": "convertSOP",
+      "family": "SOP",
+      "nodeX": 210,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3400000035762787,
+        0.5,
+        0.550000011920929
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/add1",
+          "fromName": "add1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/geo1",
+          "toName": "geo1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "feedback",
+      "path": "/project1/feedback",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": 2680,
+      "nodeY": -750,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/add3",
+          "fromName": "add3"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/bloom",
+          "toName": "bloom"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "select58",
+      "path": "/project1/select58",
+      "OPType": "selectCHOP",
+      "family": "CHOP",
+      "nodeX": 210,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/count1",
+          "toName": "count1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "select60",
+      "path": "/project1/select60",
+      "OPType": "selectTOP",
+      "family": "TOP",
+      "nodeX": 2170,
+      "nodeY": -490,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch1",
+          "toName": "switch1"
+        }
+      ],
+      "viewer": true,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "annotate1",
+      "path": "/project1/annotate1",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": 2250,
+      "nodeY": 250,
+      "nodeWidth": 550,
+      "nodeHeight": 220,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "True",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "controls",
+        "Titleheight": "30",
+        "Titlealign": "left",
+        "Bodytext": "1 - reset. 2 - change seed. 3 - change noise TOP.",
+        "Bodyfontsize": "10",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.45",
+        "Backcolorg": "0.45",
+        "Backcolorb": "0.45",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "constant1",
+      "path": "/project1/constant1",
+      "OPType": "constantMAT",
+      "family": "MAT",
+      "nodeX": 630,
+      "nodeY": -940,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.5,
+        0.20000000298023224,
+        0.05000000074505806
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "constant2",
+      "path": "/project1/constant2",
+      "OPType": "constantCHOP",
+      "family": "CHOP",
+      "nodeX": 1610,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/switch4",
+          "toName": "switch4"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "displace3",
+      "path": "/project1/displace3",
+      "OPType": "displaceTOP",
+      "family": "TOP",
+      "nodeX": 210,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/noise8",
+          "fromName": "noise8"
+        },
+        {
+          "i": 1,
+          "from": "/project1/noise8",
+          "fromName": "noise8"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/null4",
+          "toName": "null4"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": true,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "feedback1",
+      "path": "/project1/feedback1",
+      "OPType": "feedbackTOP",
+      "family": "TOP",
+      "nodeX": 630,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/null4",
+          "fromName": "null4"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/over1",
+          "toName": "over1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "feedback2",
+      "path": "/project1/feedback2",
+      "OPType": "feedbackTOP",
+      "family": "TOP",
+      "nodeX": 1000,
+      "nodeY": -750,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/ritual_ring_mix",
+          "fromName": "ritual_ring_mix"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/level2",
+          "toName": "level2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "lumablur2",
+      "path": "/project1/lumablur2",
+      "OPType": "lumablurTOP",
+      "family": "TOP",
+      "nodeX": 210,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/bloom",
+          "fromName": "bloom"
+        },
+        {
+          "i": 1,
+          "from": "/project1/ramp5",
+          "fromName": "ramp5"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/level4",
+          "toName": "level4"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "nan_guard",
+      "path": "/project1/nan_guard",
+      "OPType": "glslTOP",
+      "family": "TOP",
+      "nodeX": 1335,
+      "nodeY": -450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "NaN/Inf guard: replaces broken particle positions with seed and caps runaway length",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": null,
+      "docked": [
+        "nan_guard_info",
+        "nan_guard_pixel",
+        "nan_guard_compute"
+      ],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/level1",
+          "fromName": "level1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/null4",
+          "fromName": "null4"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/end",
+          "toName": "end"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "rgbaDelay",
+      "path": "/project1/rgbaDelay",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": 1420,
+      "nodeY": -750,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/level2",
+          "fromName": "level2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/blur1",
+          "toName": "blur1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "ramp3_keys",
+      "path": "/project1/ramp3_keys",
+      "OPType": "tableDAT",
+      "family": "DAT",
+      "nodeX": 2380,
+      "nodeY": -470,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.30000001192092896,
+        0.44999998807907104
+      ],
+      "dock": "/project1/ramp3",
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ramp4_keys",
+      "path": "/project1/ramp4_keys",
+      "OPType": "tableDAT",
+      "family": "DAT",
+      "nodeX": 1470,
+      "nodeY": -1490,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.550000011920929,
+        0.550000011920929
+      ],
+      "dock": "/project1/ramp4",
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ramp5_keys",
+      "path": "/project1/ramp5_keys",
+      "OPType": "tableDAT",
+      "family": "DAT",
+      "nodeX": 0,
+      "nodeY": -1490,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.550000011920929,
+        0.550000011920929
+      ],
+      "dock": "/project1/ramp5",
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "rgbaDelay1",
+      "path": "/project1/rgbaDelay1",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": 2260,
+      "nodeY": -750,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.6000000238418579
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/bloom1",
+          "fromName": "bloom1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/add3",
+          "toName": "add3"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "transform1",
+      "path": "/project1/transform1",
+      "OPType": "transformTOP",
+      "family": "TOP",
+      "nodeX": 2730,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 72,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/ritual_labels_switch",
+          "fromName": "ritual_labels_switch"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/moviefileout1",
+          "toName": "moviefileout1"
+        }
+      ],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "guide_start",
+      "path": "/project1/guide_start",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": -30,
+      "nodeY": 1050,
+      "nodeWidth": 1300,
+      "nodeHeight": 160,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": true,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "False",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "START HERE / RITUAL ENGINE",
+        "Titleheight": "38",
+        "Titlealign": "left",
+        "Bodytext": "Select orange ritual_engine, press P. Operation tab = test stages. Ritual tab = sensitivity, cooldown and visual response. Double-click to inspect subsystems.",
+        "Bodyfontsize": "12",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.35",
+        "Backcolorg": "0.18",
+        "Backcolorb": "0.1",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "keyboardin4",
+      "path": "/project1/keyboardin4",
+      "OPType": "keyboardinCHOP",
+      "family": "CHOP",
+      "nodeX": 0,
+      "nodeY": 450,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ritual_ring",
+      "path": "/project1/ritual_ring",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": -50,
+      "nodeY": -600,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.669185996055603,
+        0.6697670221328735,
+        0.67044597864151
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/ritual_ring_mix",
+          "toName": "ritual_ring_mix"
+        },
+        {
+          "i": 1,
+          "to": "/project1/ritual_labels_over",
+          "toName": "ritual_labels_over"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "guide_finish",
+      "path": "/project1/guide_finish",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": -30,
+      "nodeY": -1190,
+      "nodeWidth": 3200,
+      "nodeHeight": 150,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "False",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "05 / COLOR + FINAL VISUAL",
+        "Titleheight": "38",
+        "Titlealign": "left",
+        "Bodytext": "Raw visual ends at transform1. Ritual HUD is added inside ritual_engine/hud. Final program: ritual_engine/output/program_out. level10 brightness has a Ritual expression.",
+        "Bodyfontsize": "12",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.16",
+        "Backcolorg": "0.22",
+        "Backcolorb": "0.28",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "guide_render",
+      "path": "/project1/guide_render",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": -30,
+      "nodeY": -659,
+      "nodeWidth": 1193,
+      "nodeHeight": 159,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "False",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "03 / PARTICLE RENDER",
+        "Titleheight": "38",
+        "Titlealign": "left",
+        "Bodytext": "Geometry, camera, material and render.",
+        "Bodyfontsize": "12",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.16",
+        "Backcolorg": "0.22",
+        "Backcolorb": "0.28",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "guide_trails",
+      "path": "/project1/guide_trails",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": 970,
+      "nodeY": -620,
+      "nodeWidth": 2120,
+      "nodeHeight": 120,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "False",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "04 / TRAILS + BLOOM",
+        "Titleheight": "38",
+        "Titlealign": "left",
+        "Bodytext": "Feedback, channel delay and bloom preserve the original Particle Universe look.",
+        "Bodyfontsize": "12",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.16",
+        "Backcolorg": "0.22",
+        "Backcolorb": "0.28",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "moviefileout1",
+      "path": "/project1/moviefileout1",
+      "OPType": "moviefileoutTOP",
+      "family": "TOP",
+      "nodeX": 2940,
+      "nodeY": -1350,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.550000011920929,
+        0.4300000071525574,
+        0.25
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/transform1",
+          "fromName": "transform1"
+        }
+      ],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ritual_engine",
+      "path": "/project1/ritual_engine",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": -25,
+      "nodeY": 900,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "START HERE: P > Operation for testing; Ritual for tuning. Double-click for subsystems.",
+      "color": [
+        0.05096219852566719,
+        0.5002400279045105,
+        0.501924991607666
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "guide_controls",
+      "path": "/project1/guide_controls",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": -30,
+      "nodeY": 600,
+      "nodeWidth": 2900,
+      "nodeHeight": 120,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "False",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "01 / ORIGINAL KEYBOARD + MOTION CONTROLS",
+        "Titleheight": "38",
+        "Titlealign": "left",
+        "Bodytext": "Original keyboard / seed / rotation controls. Ritual stage tests live on ritual_engine > Operation.",
+        "Bodyfontsize": "12",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.16",
+        "Backcolorg": "0.22",
+        "Backcolorb": "0.28",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "nan_guard_info",
+      "path": "/project1/nan_guard_info",
+      "OPType": "infoDAT",
+      "family": "DAT",
+      "nodeX": 160,
+      "nodeY": -270,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": "/project1/nan_guard",
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "rotation_speed",
+      "path": "/project1/rotation_speed",
+      "OPType": "mathCHOP",
+      "family": "CHOP",
+      "nodeX": 1680,
+      "nodeY": 250,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3499999940395355,
+        0.550000011920929,
+        0.30000001192092896
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/speed1",
+          "fromName": "speed1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/null1",
+          "toName": "null1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "guide_particles",
+      "path": "/project1/guide_particles",
+      "OPType": "annotateCOMP",
+      "family": "COMP",
+      "nodeX": -30,
+      "nodeY": 0,
+      "nodeWidth": 3000,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.44999998807907104,
+        0.44999998807907104,
+        0.44999998807907104
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": true,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": true,
+      "ann": {
+        "w": null,
+        "h": null,
+        "text": ""
+      },
+      "pars": {
+        "pageindex": "3",
+        "opviewer": "./annotation",
+        "enable": "True",
+        "encloseops": "False",
+        "utility": "False",
+        "includeinorder": "True",
+        "order": "0.0",
+        "layerzone": "belowgrid",
+        "layer": "0.0",
+        "ext": "0",
+        "ext0object": "op.TDAnnotate.mod.AnnotateExt.AnnotateExt(me)",
+        "ext0name": "",
+        "ext0promote": "True",
+        "initextonstart": "False",
+        "parentshortcut": "Annotate",
+        "opshortcut": "",
+        "iop": "0",
+        "iop0shortcut": "",
+        "iop0op": "",
+        "enablecloning": "True",
+        "clone": "",
+        "loadondemand": "False",
+        "enableexternaltox": "True",
+        "externaltox": "",
+        "reloadcustom": "True",
+        "reloadbuiltin": "True",
+        "savebackup": "True",
+        "subcompname": "",
+        "relpath": "inherit",
+        "parmcolorspace": "srgb",
+        "parmreferencewhite": "default",
+        "Titletext": "02 / PARTICLE FIELD + POSITION FEEDBACK",
+        "Titleheight": "38",
+        "Titlealign": "left",
+        "Bodytext": "Flow left to right. Orange-linked parameters: noise2 amplitude responds to movement/rhythm; pointtransform1 scale responds to stage/progress.",
+        "Bodyfontsize": "12",
+        "Bodylimitwidth": "False",
+        "Bodymaxwidth": "1000",
+        "Mode": "annotate",
+        "Smartquote": "False",
+        "Bodywordwrap": "True",
+        "Backcolorr": "0.16",
+        "Backcolorg": "0.22",
+        "Backcolorb": "0.28",
+        "Backcoloralpha": "1.0",
+        "Opacity": "1.0",
+        "Opviewerdisplay": "False",
+        "Opviewer": "",
+        "Opviewerinteractive": "False",
+        "Opvieweroversize": "natural",
+        "Opviewersizew": "800.0",
+        "Opviewersizeh": "800.0",
+        "Opviewerscale": "1.0",
+        "Opviewerjustifyx": "0.0",
+        "Opviewerjustifyy": "0.0",
+        "Opviewerfillbodytitle": "False",
+        "Opviewerzoom": "1.0",
+        "Opvieweroffsetx": "0.0",
+        "Opvieweroffsety": "0.0",
+        "Opviewerfillalpha": "1.0",
+        "Version": "1.0"
+      }
+    },
+    {
+      "name": "nan_guard_pixel",
+      "path": "/project1/nan_guard_pixel",
+      "OPType": "textDAT",
+      "family": "DAT",
+      "nodeX": 1335,
+      "nodeY": -600,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": "/project1/nan_guard",
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "pointtransform1",
+      "path": "/project1/pointtransform1",
+      "OPType": "pointtransformTOP",
+      "family": "TOP",
+      "nodeX": 1050,
+      "nodeY": -300,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.3199999928474426,
+        0.47999998927116394,
+        0.6399999856948853
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/over1",
+          "fromName": "over1"
+        },
+        {
+          "i": 1,
+          "from": "/project1/noise2",
+          "fromName": "noise2"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/level1",
+          "toName": "level1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ritual_ring_mix",
+      "path": "/project1/ritual_ring_mix",
+      "OPType": "addTOP",
+      "family": "TOP",
+      "nodeX": 850,
+      "nodeY": -550,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/ritual_particle_fit",
+          "fromName": "ritual_particle_fit"
+        },
+        {
+          "i": 1,
+          "from": "/project1/ritual_ring",
+          "fromName": "ritual_ring"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/feedback2",
+          "toName": "feedback2"
+        },
+        {
+          "i": 0,
+          "to": "/project1/add2",
+          "toName": "add2"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "nan_guard_compute",
+      "path": "/project1/nan_guard_compute",
+      "OPType": "textDAT",
+      "family": "DAT",
+      "nodeX": 320,
+      "nodeY": -270,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": "/project1/nan_guard",
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": true,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "mcp_webserver_base",
+      "path": "/project1/mcp_webserver_base",
+      "OPType": "baseCOMP",
+      "family": "COMP",
+      "nodeX": 660,
+      "nodeY": 900,
+      "nodeWidth": 160,
+      "nodeHeight": 130,
+      "comment": "",
+      "color": [
+        0.05000000074505806,
+        0.3499999940395355,
+        0.5
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [],
+      "outputs": [],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": true,
+      "isAnnotation": false
+    },
+    {
+      "name": "ritual_labels_over",
+      "path": "/project1/ritual_labels_over",
+      "OPType": "compositeTOP",
+      "family": "TOP",
+      "nodeX": 2670,
+      "nodeY": -1500,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/ritual_ring",
+          "fromName": "ritual_ring"
+        },
+        {
+          "i": 1,
+          "from": "/project1/level10",
+          "fromName": "level10"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/ritual_labels_switch",
+          "toName": "ritual_labels_switch"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ritual_particle_fit",
+      "path": "/project1/ritual_particle_fit",
+      "OPType": "transformTOP",
+      "family": "TOP",
+      "nodeX": 700,
+      "nodeY": -475,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/render1",
+          "fromName": "render1"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/ritual_ring_mix",
+          "toName": "ritual_ring_mix"
+        }
+      ],
+      "viewer": true,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    },
+    {
+      "name": "ritual_labels_switch",
+      "path": "/project1/ritual_labels_switch",
+      "OPType": "switchTOP",
+      "family": "TOP",
+      "nodeX": 2820,
+      "nodeY": -1500,
+      "nodeWidth": 130,
+      "nodeHeight": 90,
+      "comment": "",
+      "color": [
+        0.6700000166893005,
+        0.6700000166893005,
+        0.6700000166893005
+      ],
+      "dock": null,
+      "docked": [],
+      "inputs": [
+        {
+          "i": 0,
+          "from": "/project1/level10",
+          "fromName": "level10"
+        },
+        {
+          "i": 1,
+          "from": "/project1/ritual_labels_over",
+          "fromName": "ritual_labels_over"
+        }
+      ],
+      "outputs": [
+        {
+          "i": 0,
+          "to": "/project1/transform1",
+          "toName": "transform1"
+        }
+      ],
+      "viewer": false,
+      "display": false,
+      "bypass": false,
+      "isCOMP": false,
+      "isAnnotation": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "nan_guard",
+      "to": "end",
+      "i": 0
+    },
+    {
+      "from": "switch3",
+      "to": "pos",
+      "i": 0
+    },
+    {
+      "from": "blur1",
+      "to": "add2",
+      "i": 0
+    },
+    {
+      "from": "ritual_ring_mix",
+      "to": "add2",
+      "i": 1
+    },
+    {
+      "from": "add2",
+      "to": "add3",
+      "i": 0
+    },
+    {
+      "from": "rgbaDelay1",
+      "to": "add3",
+      "i": 1
+    },
+    {
+      "from": "convert1",
+      "to": "geo1",
+      "i": 0
+    },
+    {
+      "from": "feedback",
+      "to": "bloom",
+      "i": 0
+    },
+    {
+      "from": "rgbaDelay",
+      "to": "blur1",
+      "i": 0
+    },
+    {
+      "from": "end",
+      "to": "comp1",
+      "i": 0
+    },
+    {
+      "from": "math2",
+      "to": "comp1",
+      "i": 1
+    },
+    {
+      "from": "level4",
+      "to": "comp2",
+      "i": 0
+    },
+    {
+      "from": "level5",
+      "to": "comp2",
+      "i": 1
+    },
+    {
+      "from": "noise1",
+      "to": "hold1",
+      "i": 0
+    },
+    {
+      "from": "select2",
+      "to": "hold1",
+      "i": 1
+    },
+    {
+      "from": "select1",
+      "to": "math1",
+      "i": 0
+    },
+    {
+      "from": "math3",
+      "to": "math2",
+      "i": 0
+    },
+    {
+      "from": "end",
+      "to": "math3",
+      "i": 0
+    },
+    {
+      "from": "rotation_speed",
+      "to": "null1",
+      "i": 0
+    },
+    {
+      "from": "hold1",
+      "to": "null2",
+      "i": 0
+    },
+    {
+      "from": "count1",
+      "to": "null3",
+      "i": 0
+    },
+    {
+      "from": "displace3",
+      "to": "null4",
+      "i": 0
+    },
+    {
+      "from": "feedback1",
+      "to": "over1",
+      "i": 0
+    },
+    {
+      "from": "level3",
+      "to": "over1",
+      "i": 1
+    },
+    {
+      "from": "switch1",
+      "to": "ramp3",
+      "i": 0
+    },
+    {
+      "from": "comp2",
+      "to": "ramp4",
+      "i": 0
+    },
+    {
+      "from": "bloom",
+      "to": "ramp5",
+      "i": 0
+    },
+    {
+      "from": "tex3d1",
+      "to": "tima1",
+      "i": 0
+    },
+    {
+      "from": "ramp4",
+      "to": "tima1",
+      "i": 1
+    },
+    {
+      "from": "add2",
+      "to": "bloom1",
+      "i": 0
+    },
+    {
+      "from": "select58",
+      "to": "count1",
+      "i": 0
+    },
+    {
+      "from": "pointtransform1",
+      "to": "level1",
+      "i": 0
+    },
+    {
+      "from": "feedback2",
+      "to": "level2",
+      "i": 0
+    },
+    {
+      "from": "null4",
+      "to": "level3",
+      "i": 0
+    },
+    {
+      "from": "lumablur2",
+      "to": "level4",
+      "i": 0
+    },
+    {
+      "from": "noise4",
+      "to": "level5",
+      "i": 0
+    },
+    {
+      "from": "lookup1",
+      "to": "level7",
+      "i": 0
+    },
+    {
+      "from": "over1",
+      "to": "noise2",
+      "i": 0
+    },
+    {
+      "from": "over1",
+      "to": "noise2",
+      "i": 1
+    },
+    {
+      "from": "over1",
+      "to": "noise3",
+      "i": 0
+    },
+    {
+      "from": "over1",
+      "to": "noise3",
+      "i": 1
+    },
+    {
+      "from": "level4",
+      "to": "noise4",
+      "i": 0
+    },
+    {
+      "from": "math1",
+      "to": "speed1",
+      "i": 0
+    },
+    {
+      "from": "comp2",
+      "to": "tex3d1",
+      "i": 0
+    },
+    {
+      "from": "level7",
+      "to": "level10",
+      "i": 0
+    },
+    {
+      "from": "switch5",
+      "to": "lookup1",
+      "i": 0
+    },
+    {
+      "from": "hold1",
+      "to": "select1",
+      "i": 0
+    },
+    {
+      "from": "comp1",
+      "to": "switch1",
+      "i": 0
+    },
+    {
+      "from": "select60",
+      "to": "switch1",
+      "i": 1
+    },
+    {
+      "from": "switch1",
+      "to": "switch3",
+      "i": 0
+    },
+    {
+      "from": "ramp3",
+      "to": "switch3",
+      "i": 1
+    },
+    {
+      "from": "lfo1",
+      "to": "switch4",
+      "i": 0
+    },
+    {
+      "from": "constant2",
+      "to": "switch4",
+      "i": 1
+    },
+    {
+      "from": "comp2",
+      "to": "switch5",
+      "i": 0
+    },
+    {
+      "from": "tima1",
+      "to": "switch5",
+      "i": 1
+    },
+    {
+      "from": "add1",
+      "to": "convert1",
+      "i": 0
+    },
+    {
+      "from": "add3",
+      "to": "feedback",
+      "i": 0
+    },
+    {
+      "from": "noise8",
+      "to": "displace3",
+      "i": 0
+    },
+    {
+      "from": "noise8",
+      "to": "displace3",
+      "i": 1
+    },
+    {
+      "from": "null4",
+      "to": "feedback1",
+      "i": 0
+    },
+    {
+      "from": "ritual_ring_mix",
+      "to": "feedback2",
+      "i": 0
+    },
+    {
+      "from": "bloom",
+      "to": "lumablur2",
+      "i": 0
+    },
+    {
+      "from": "ramp5",
+      "to": "lumablur2",
+      "i": 1
+    },
+    {
+      "from": "level1",
+      "to": "nan_guard",
+      "i": 0
+    },
+    {
+      "from": "null4",
+      "to": "nan_guard",
+      "i": 1
+    },
+    {
+      "from": "level2",
+      "to": "rgbaDelay",
+      "i": 0
+    },
+    {
+      "from": "bloom1",
+      "to": "rgbaDelay1",
+      "i": 0
+    },
+    {
+      "from": "ritual_labels_switch",
+      "to": "transform1",
+      "i": 0
+    },
+    {
+      "from": "transform1",
+      "to": "moviefileout1",
+      "i": 0
+    },
+    {
+      "from": "speed1",
+      "to": "rotation_speed",
+      "i": 0
+    },
+    {
+      "from": "over1",
+      "to": "pointtransform1",
+      "i": 0
+    },
+    {
+      "from": "noise2",
+      "to": "pointtransform1",
+      "i": 1
+    },
+    {
+      "from": "ritual_particle_fit",
+      "to": "ritual_ring_mix",
+      "i": 0
+    },
+    {
+      "from": "ritual_ring",
+      "to": "ritual_ring_mix",
+      "i": 1
+    },
+    {
+      "from": "ritual_ring",
+      "to": "ritual_labels_over",
+      "i": 0
+    },
+    {
+      "from": "level10",
+      "to": "ritual_labels_over",
+      "i": 1
+    },
+    {
+      "from": "render1",
+      "to": "ritual_particle_fit",
+      "i": 0
+    },
+    {
+      "from": "level10",
+      "to": "ritual_labels_switch",
+      "i": 0
+    },
+    {
+      "from": "ritual_labels_over",
+      "to": "ritual_labels_switch",
+      "i": 1
+    }
+  ],
+  "project": "Ritual_Engine_MediaPipe_11Control_2026-11-11.38_Grok.toe",
+  "savetime": "Thu Nov 12 16:22:21 2026"
+}

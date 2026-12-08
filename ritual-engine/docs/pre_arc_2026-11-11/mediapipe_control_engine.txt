@@ -1,0 +1,203 @@
+# Phase 4 MediaPipe control engine (Grok). Feature layer = OSC from external python; musical logic here.
+import math
+ROOT = me.parent()
+RE = ROOT.parent()
+MAP = [('presence','RE_01_Kick'),('body_proximity','RE_02_Sub'),('right_hand_speed','RE_03_Hats'),
+       ('left_hand_raise_event','RE_04_Bell'),('horizontal_body_position','RE_05_Grime_Lead'),
+       ('torso_speed','RE_06_Melodic_Bass'),('person_count','RE_07_Choir_Bass'),('arm_span','RE_08_Choir_Pad'),
+       ('group_closeness','RE_09_Choir_Base'),('motion_irregularity','RE_10_Texture'),('stillness_duration','RE_11_Atmosphere')]
+DIAG = ['tracking_confidence','pose_count','camera_fps','frame_age_ms','heartbeat']
+S = {'t':None,'hb':None,'hb_t':-1e9,'msgs':0}
+ST = {f:dict(sm=0.,req=0,on_t=-1e9,off_t=-1e9,qidx=None,com=0,gain=0.) for f,_ in MAP}
+
+CLOCK = None  # test hook: callable returning seconds
+def clock(): return CLOCK() if CLOCK else absTime.seconds
+
+def clamp(x,a=0.,b=1.): return a if x<a else b if x>b else x
+
+def cal():
+    t = ROOT.op('calibration'); out = {}
+    hdr = [c.val for c in t.row(0)]
+    for r in range(1,t.numRows):
+        row = {hdr[i]:t[r,i].val for i in range(t.numCols)}
+        out[row['feature']] = {k:(float(v) if k not in ('feature','stem') else v) for k,v in row.items()}
+    return out
+
+def osc_values():
+    d = {}
+    o = ROOT.op('osc_in')
+    for c in o.chans(): d[c.name.split('/')[-1]] = c.eval()
+    return d
+
+def mode():
+    cm = RE.op('controls/control_mode')
+    if cm['MANUAL_TEST'].eval() > .5: return 'MANUAL_TEST'
+    if cm['MEDIAPIPE_11'].eval() > .5: return 'MEDIAPIPE_11'
+    return 'LEGACY_STAGE'
+
+def put(name, values):
+    n = ROOT.op(name)
+    for i,v in enumerate(values): getattr(n.par,'const%dvalue'%i).val = v
+
+def step():
+    now = clock()
+    dt = 0. if S['t'] is None else clamp(now-S['t'],0.,.1)
+    S['t'] = now
+    gp = ROOT.op('global_settings')
+    stale_after = gp['stale_timeout_s'].eval(); stale_fade = gp['stale_fade_s'].eval()
+    vals = osc_values()
+    hb = vals.get('heartbeat')
+    if hb is not None and hb != S['hb']: S['hb'] = hb; S['hb_t'] = now; S['msgs'] += 1
+    age = now - S['hb_t']
+    stale = age > stale_after
+    conf = vals.get('tracking_confidence',0.)
+    rt = RE.op('runtime').module
+    beatpos = (now - rt.EPOCH) / rt.BEAT
+    m = mode()
+    C = cal(); man = ROOT.op('manual_test')
+    raw=[];proc=[];gains=[];reqs=[];coms=[];rows=[]
+    for f,stem in MAP:
+        c = C[f]; s = ST[f]
+        r = vals.get(f,0.)
+        lo,hi = c['in_lo'],c['in_hi']
+        n = clamp((r-lo)/(hi-lo)) if hi!=lo else 0.
+        if stale: n = 0.
+        tc = c['attack_s'] if n > s['sm'] else c['release_s']
+        s['sm'] = n if tc <= 1e-4 else s['sm'] + (n-s['sm'])*(1-math.exp(-dt/tc))
+        if not s['req']:
+            ok = (not stale) and conf >= c['conf_min'] and (now-s['off_t']) >= c['cooldown_s']
+            if ok and s['sm'] >= c['on_th']: s['req']=1; s['on_t']=now
+        else:
+            if stale: s['req']=0; s['off_t']=now
+            elif s['sm'] <= c['off_th'] and (now-s['on_t']) >= c['min_on_s']: s['req']=0; s['off_t']=now
+        target = (1 if man[stem].eval() > .5 else 0) if m=='MANUAL_TEST' else s['req']
+        q = max(c['quant_beats'],.125); idx = math.floor(beatpos/q)
+        if s['qidx'] is None or idx != s['qidx']:
+            s['qidx'] = idx; s['com'] = target
+        if stale and m=='MEDIAPIPE_11': s['com'] = 0
+        fade = stale_fade if (stale and m=='MEDIAPIPE_11') else c['fade_s']
+        goal = s['com']*c['level']
+        d = dt/max(fade,1e-3)
+        s['gain'] = min(goal, s['gain']+d) if goal > s['gain'] else max(goal, s['gain']-d)
+        raw.append(r); proc.append(s['sm']); gains.append(s['gain']); reqs.append(target); coms.append(s['com'])
+        rows.append([stem,f,'%.3f'%r,'%.3f'%s['sm'],'%.2f'%conf,target,s['com'],'%.3f'%s['gain']])
+    put('raw_features', raw + [vals.get(k,0.) for k in DIAG] + [age if age<1e6 else 999., int(stale)])
+    put('processed_features', proc)
+    put('track_controls', gains)
+    put('track_state', reqs + coms)
+    t = ROOT.op('diagnostics')
+    t.clear(); t.appendRow(['stem','feature','raw','processed','confidence','requested','committed','gain'])
+    for row in rows: t.appendRow(row)
+    visual()
+    t.appendRow(['MODE',m,'stale',int(stale),'hb_age','%.2f'%min(age,999),'osc_updates',S['msgs']])
+
+# ---- Visual/HUD driver + NaN guard + app supervisor (Grok, 2026-11-04 follow-up) ----
+import subprocess, os
+APPDIR = '/Users/retochen/Documents/Codex/2026-11-04/Ritual_Engine_MediaPipe_11Control/mediapipe_app'
+PIDFILE = '/Users/retochen/.grokbot/p4/mediapipe_app.pid'
+PIDS = '/Users/retochen/.grokbot/p4/mp_pids.sh'
+V = {'last_check':-1e9,'probe':None,'alive':0,'nan_resets':0,'last_nan':-1e9}
+
+def fin(x, lo=-1e6, hi=1e6):
+    try: x = float(x)
+    except Exception: return 0.
+    if x != x or x in (float('inf'), float('-inf')): return 0.
+    return lo if x < lo else hi if x > hi else x
+
+def ch(path, name):
+    o = RE.op(path)
+    try:
+        c = o[name] if o is not None else None
+        return fin(c.eval()) if c is not None else 0.
+    except Exception: return 0.
+
+def ctrl_mode():
+    try: return str(RE.par.Controlmode.eval())
+    except Exception: return {'LEGACY_STAGE':'legacy','MEDIAPIPE_11':'mediapipe','MANUAL_TEST':'manual'}[mode()]
+
+def visual():
+    m = ctrl_mode()
+    beat = ch('audio/audio_sync','beat_phase')
+    if m == 'legacy':
+        v = dict(movement=ch('vision/ritual_controls','movement'), rhythm=ch('vision/ritual_controls','rhythm'),
+                 state=ch('vision/ritual_controls','state'), progress=ch('vision/ritual_controls','progress'),
+                 charge=ch('vision/stage_metrics','charge'), active_stage=ch('audio/audio_sync','active_stage'))
+        v = {k:fin(x,0,10) for k,x in v.items()}
+    else:
+        p = {f:fin(ST[f]['sm'],0,1) for f,_ in MAP}
+        g = [fin(ST[f]['gain'],0,1) for f,_ in MAP]
+        n = sum(1 for f,_ in MAP if ST[f]['com'])
+        frac = n/11.
+        v = dict(movement=max(p['right_hand_speed'],p['torso_speed'],p['motion_irregularity']),
+                 rhythm=fin(.5*p['motion_irregularity']+.5*p['right_hand_speed'],0,1),
+                 state=round(3*frac), progress=frac, charge=3.4*sum(g)/11., active_stage=round(3*frac))
+    v['beat_phase'] = fin(beat,0,1); v['active_count'] = sum(1 for f,_ in MAP if ST[f]['com']) if m!='legacy' else 0
+    v['mp_mode'] = 0 if m=='legacy' else 1
+    keys = ['movement','rhythm','state','progress','charge','active_stage','beat_phase','active_count','mp_mode']
+    put('visual_drive', [v[k] for k in keys])
+    supervise()
+
+def hud_text():
+    m = ctrl_mode(); rf = ROOT.op('raw_features')
+    stale = rf['stale'].eval() > .5
+    lines = ['MODE %s   conf %.2f   poses %d   OSC %s (%.1fs)' % ('MEDIAPIPE_11' if m=='mediapipe' else 'MANUAL_TEST',
+             fin(rf['tracking_confidence'].eval()), int(fin(rf['pose_count'].eval())), 'STALE' if stale else 'live', min(fin(rf['heartbeat_age_s'].eval()),99))]
+    for f,stem in MAP:
+        s = ST[f]
+        lines.append('%-18s %-20s %.2f  %-3s %.2f' % (stem[6:].replace('_',' '), f[:20], fin(s['sm']), 'ON' if s['com'] else 'off', fin(s['gain'])))
+    return '\n'.join(lines)
+
+def fraction():
+    return sum(1 for f,_ in MAP if ST[f]['com'])/11.
+
+def label(i):
+    n = sum(1 for f,_ in MAP if ST[f]['com'])
+    if i == 0: return 'MEDIAPIPE 11\n%d / 11 STEMS ON' % n
+    return ['', 'KICK SUB HATS BELL\nLEAD MEL-BASS', 'CHOIR BASS PAD BASE', 'TEXTURE ATMOS'][i]
+
+# --- NaN guard: once per second sample a 1x1 analyze TOP of program_out
+def nan_guard(now):
+    a = ROOT.op('nan_probe')
+    if a is None: return
+    try: px = a.sample(x=0, y=0)
+    except Exception: return
+    if any(c != c or abs(c) == float('inf') for c in px):
+        for fb in op('/project1').findChildren(type=feedbackTOP):
+            if not fb.path.startswith('/project1/TDMCP'): fb.par.resetpulse.pulse()
+        V['nan_resets'] += 1; V['last_nan'] = now
+
+# --- MediaPipe app supervisor (non-blocking subprocess)
+def app_alive_async():
+    # Fork-free liveness check (2026-11-04 audio fix). The old version spawned a
+    # subprocess (pgrep+lsof) every second; forking the TouchDesigner process made the
+    # Audio Device Out queue flush to 0 about once per second -> audible buzz/crackle.
+    # Now: read the pid file written by launch_app() and test it with os.kill(pid, 0).
+    alive = 0
+    try:
+        with open(PIDFILE) as f: pid = int(f.read().strip() or 0)
+        if pid > 0:
+            os.kill(pid, 0); alive = 1
+    except Exception:
+        alive = 0
+    V['alive'] = alive
+
+def supervise():
+    now = absTime.seconds
+    if now - V['last_check'] >= 1.0:
+        V['last_check'] = now
+        app_alive_async(); nan_guard(now)
+        put('app_status', [V['alive'], V['nan_resets']])
+
+def launch_app():
+    app_alive_now = bool(subprocess.run([PIDS], stdout=subprocess.PIPE, timeout=2).stdout.strip())
+    if app_alive_now: V['alive'] = 1; put('app_status',[1,V['nan_resets']]); return 'already running'
+    sh = "cd %s && echo $$ > %s && MPLCONFIGDIR=$PWD/.matplotlib exec .venv/bin/python app.py" % (APPDIR, PIDFILE)
+    subprocess.Popen(['osascript','-e','tell application "Terminal" to do script "%s"' % sh.replace('"','\\"')],
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    V['alive'] = 1; put('app_status',[1,V['nan_resets']])
+    return 'launched'
+
+def stop_app():
+    subprocess.Popen(['/bin/sh','-c','kill -TERM $(%s) 2>/dev/null' % PIDS], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    # camera stays off until pgrep (supervise) confirms exit -> app_status alive=0
+    return 'sigterm sent'

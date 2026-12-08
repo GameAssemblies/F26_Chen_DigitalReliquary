@@ -1,0 +1,120 @@
+{
+  "correct": {
+    "first_on_s": {
+      "RE_11_Atmosphere": 3.5,
+      "RE_10_Texture": 88.7,
+      "RE_08_Choir_Pad": 125.25,
+      "RE_07_Choir_Bass": 132.2,
+      "RE_09_Choir_Base": 135.7,
+      "RE_01_Kick": 142.65,
+      "RE_04_Bell": 143.5,
+      "RE_03_Hats": 144.8,
+      "RE_02_Sub": 151.35,
+      "RE_06_Melodic_Bass": 154.8,
+      "RE_05_Grime_Lead": 217.4
+    },
+    "first_off_s": {},
+    "max_active": 11,
+    "peak_reached": true,
+    "silent_at_end": false
+  },
+  "flailing": {
+    "first_on_s": {
+      "RE_11_Atmosphere": 3.5
+    },
+    "first_off_s": {},
+    "max_active": 1,
+    "peak_reached": false,
+    "silent_at_end": false
+  },
+  "absence": {
+    "first_on_s": {
+      "RE_11_Atmosphere": 3.5,
+      "RE_10_Texture": 88.7,
+      "RE_08_Choir_Pad": 125.25,
+      "RE_07_Choir_Bass": 132.2,
+      "RE_09_Choir_Base": 135.7,
+      "RE_01_Kick": 142.65,
+      "RE_04_Bell": 143.5,
+      "RE_03_Hats": 144.8,
+      "RE_02_Sub": 151.35,
+      "RE_06_Melodic_Bass": 154.8,
+      "RE_05_Grime_Lead": 217.4
+    },
+    "first_off_s": {
+      "RE_05_Grime_Lead": 302.65,
+      "RE_04_Bell": 304.15,
+      "RE_03_Hats": 306.1,
+      "RE_06_Melodic_Bass": 309.6,
+      "RE_02_Sub": 311.35,
+      "RE_01_Kick": 313.05,
+      "RE_08_Choir_Pad": 316.55,
+      "RE_07_Choir_Bass": 320.0,
+      "RE_09_Choir_Base": 320.0,
+      "RE_10_Texture": 325.25,
+      "RE_11_Atmosphere": 328.7
+    },
+    "max_active": 11,
+    "peak_reached": true,
+    "silent_at_end": true
+  },
+  "stale": {
+    "first_on_s": {
+      "RE_11_Atmosphere": 3.5,
+      "RE_10_Texture": 88.7,
+      "RE_08_Choir_Pad": 125.25,
+      "RE_07_Choir_Bass": 132.2,
+      "RE_09_Choir_Base": 135.7,
+      "RE_01_Kick": 142.65,
+      "RE_04_Bell": 143.5,
+      "RE_03_Hats": 144.8,
+      "RE_02_Sub": 151.35,
+      "RE_06_Melodic_Bass": 154.8,
+      "RE_05_Grime_Lead": 217.4
+    },
+    "first_off_s": {
+      "RE_05_Grime_Lead": 300.9,
+      "RE_04_Bell": 304.15,
+      "RE_03_Hats": 306.1,
+      "RE_06_Melodic_Bass": 309.6,
+      "RE_02_Sub": 311.35,
+      "RE_01_Kick": 313.05,
+      "RE_08_Choir_Pad": 316.55,
+      "RE_07_Choir_Bass": 320.0,
+      "RE_09_Choir_Base": 320.0,
+      "RE_10_Texture": 325.25,
+      "RE_11_Atmosphere": 328.7
+    },
+    "max_active": 11,
+    "peak_reached": true,
+    "silent_at_end": true
+  },
+  "solo": {
+    "first_on_s": {
+      "RE_11_Atmosphere": 3.5,
+      "RE_10_Texture": 88.7,
+      "RE_08_Choir_Pad": 125.25,
+      "RE_07_Choir_Bass": 132.2,
+      "RE_09_Choir_Base": 135.7,
+      "RE_01_Kick": 142.65,
+      "RE_04_Bell": 143.5,
+      "RE_03_Hats": 144.8,
+      "RE_02_Sub": 151.35,
+      "RE_06_Melodic_Bass": 154.8,
+      "RE_05_Grime_Lead": 217.4
+    },
+    "first_off_s": {},
+    "max_active": 11,
+    "peak_reached": true,
+    "silent_at_end": false
+  },
+  "empty_room": "200 seconds: all gains 0",
+  "head_missing": {
+    "max_active": 10,
+    "peak_reached": false
+  },
+  "solo_fallback_off": {
+    "max_active": 3,
+    "peak_reached": false
+  }
+}

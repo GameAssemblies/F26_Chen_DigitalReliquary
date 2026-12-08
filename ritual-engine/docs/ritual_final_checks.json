@@ -1,0 +1,123 @@
+{
+  "protected_changed": [],
+  "audio_files": [
+    {
+      "path": "/project1/ritual_engine/audio/stem_02_sub",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_01_kick",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_03_hats",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_04_bell",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_10_texture",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_08_choir_pad",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_05_grime_lead",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_07_choir_bass",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_09_choir_base",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_11_atmosphere",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    },
+    {
+      "path": "/project1/ritual_engine/audio/stem_06_melodic_bass",
+      "play": true,
+      "cue": false,
+      "speed": 1.0
+    }
+  ],
+  "preview_off": true,
+  "clock_hook_off": true,
+  "simulation_off": true,
+  "readme_synced": true,
+  "core_matches_offline": true,
+  "osc_channels": [
+    "ritual/presence",
+    "ritual/body_proximity",
+    "ritual/right_hand_speed",
+    "ritual/left_hand_raise_event",
+    "ritual/horizontal_body_position",
+    "ritual/torso_speed",
+    "ritual/person_count",
+    "ritual/arm_span",
+    "ritual/group_closeness",
+    "ritual/motion_irregularity",
+    "ritual/stillness_duration",
+    "ritual/tracking_confidence",
+    "ritual/pose_count",
+    "ritual/camera_fps",
+    "ritual/frame_age_ms",
+    "ritual/heartbeat",
+    "ritual/locomotion",
+    "ritual/leg_speed",
+    "ritual/leg_periodicity",
+    "ritual/torso_rhythm",
+    "ritual/sway_steadiness",
+    "ritual/head_nod_energy",
+    "ritual/head_beat_lock",
+    "ritual/left_hand_held"
+  ],
+  "performance": {
+    "fps_min": 29.0,
+    "fps_mean": 58.1,
+    "fps_max": 60.0,
+    "ring_gpu_ms_mean": 0.03238335039932281,
+    "samples": 20
+  },
+  "pose_count": 0.0,
+  "all_gains": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

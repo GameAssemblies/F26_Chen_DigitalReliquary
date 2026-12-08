@@ -1,0 +1,73 @@
+{
+  "camera_index": 0,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fps": 30,
+  "mirror": true,
+  "num_poses": 4,
+  "min_pose_detection_confidence": 0.55,
+  "min_pose_presence_confidence": 0.55,
+  "min_tracking_confidence": 0.55,
+  "osc_host": "127.0.0.1",
+  "osc_port": 9000,
+  "show_debug_window": true,
+  "model_path": "models/pose_landmarker_lite.task",
+  "feature_ranges": {
+    "body_proximity": [
+      0.16,
+      0.55
+    ],
+    "right_hand_speed": [
+      0.0,
+      4.0
+    ],
+    "torso_speed": [
+      0.0,
+      1.6
+    ],
+    "arm_span": [
+      0.8,
+      3.4
+    ],
+    "motion_irregularity": [
+      0.02,
+      1.2
+    ],
+    "stillness_seconds": [
+      0.0,
+      10.0
+    ]
+  },
+  "gesture": {
+    "left_hand_raise_margin": 0.08,
+    "left_hand_min_upward_speed": 0.35,
+    "left_hand_raise_cooldown_seconds": 1.0
+  },
+  "tracking": {
+    "minimum_visibility": 0.45,
+    "lost_pose_grace_seconds": 0.5,
+    "stillness_speed_threshold": 0.08,
+    "history_seconds": 2.0
+  },
+  "ritual_features": {
+    "bpm": 138,
+    "visibility_min": 0.45,
+    "scale_min": 0.05,
+    "gap_reset_s": 1.0,
+    "identity_jump_max": 0.75,
+    "locomotion_scale": 2.0,
+    "leg_speed_scale": 3.0,
+    "left_raise_margin": 0.08,
+    "history_s": 6.0,
+    "history_min_s": 2.5,
+    "analysis_interval_s": 0.15,
+    "resample_hz": 30,
+    "beat_tolerance": 0.18,
+    "torso_energy_min": 0.025,
+    "leg_energy_min": 0.025,
+    "head_energy_floor": 0.018,
+    "head_energy_scale": 0.15,
+    "sway_energy_min": 0.045,
+    "invalid_grace_s": 1.0
+  }
+}

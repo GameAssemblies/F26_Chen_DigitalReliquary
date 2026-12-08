@@ -1,0 +1,52 @@
+{
+  "camera_index": 0,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fps": 30,
+  "mirror": true,
+  "num_poses": 4,
+  "min_pose_detection_confidence": 0.55,
+  "min_pose_presence_confidence": 0.55,
+  "min_tracking_confidence": 0.55,
+  "osc_host": "127.0.0.1",
+  "osc_port": 9000,
+  "show_debug_window": true,
+  "model_path": "models/pose_landmarker_lite.task",
+  "feature_ranges": {
+    "body_proximity": [
+      0.16,
+      0.55
+    ],
+    "right_hand_speed": [
+      0.0,
+      4.0
+    ],
+    "torso_speed": [
+      0.0,
+      1.6
+    ],
+    "arm_span": [
+      0.8,
+      3.4
+    ],
+    "motion_irregularity": [
+      0.02,
+      1.2
+    ],
+    "stillness_seconds": [
+      0.0,
+      10.0
+    ]
+  },
+  "gesture": {
+    "left_hand_raise_margin": 0.08,
+    "left_hand_min_upward_speed": 0.35,
+    "left_hand_raise_cooldown_seconds": 1.0
+  },
+  "tracking": {
+    "minimum_visibility": 0.45,
+    "lost_pose_grace_seconds": 0.5,
+    "stillness_speed_threshold": 0.08,
+    "history_seconds": 2.0
+  }
+}

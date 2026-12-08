@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Ritual Engine camera -> MediaPipe -> eleven OSC feature channels."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import time
+from pathlib import Path
+
+import cv2
+
+from camera import open_camera
+from feature_extractor import FEATURE_NAMES, FeatureExtractor
+from osc_sender import RitualOscSender
+from pose_tracker import PoseTracker
+
+
+BASE_DIR = Path(__file__).resolve().parent
+
+
+def load_config(path: str | None) -> dict:
+    config_path = Path(path).expanduser().resolve() if path else BASE_DIR / "config.json"
+    with config_path.open("r", encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def draw_debug(frame, raw_poses, features, fps):
+    height, width = frame.shape[:2]
+    connections = (
+        (11, 12), (11, 13), (13, 15), (12, 14), (14, 16),
+        (11, 23), (12, 24), (23, 24), (23, 25), (24, 26),
+    )
+    for pose in raw_poses:
+        for a, b in connections:
+            if a < len(pose) and b < len(pose):
+                pa, pb = pose[a], pose[b]
+                cv2.line(frame, (int(pa.x * width), int(pa.y * height)),
+                         (int(pb.x * width), int(pb.y * height)), (70, 220, 150), 2)
+    y = 22
+    cv2.putText(frame, f"Ritual Engine MediaPipe  {fps:4.1f} FPS", (12, y),
+                cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1, cv2.LINE_AA)
+    for name in FEATURE_NAMES:
+        y += 19
+        cv2.putText(frame, f"{name:27s} {features[name]:.3f}", (12, y),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.43, (255, 220, 80), 1, cv2.LINE_AA)
+    return frame
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config")
+    parser.add_argument("--no-window", action="store_true")
+    parser.add_argument("--camera", type=int)
+    args = parser.parse_args()
+    config = load_config(args.config)
+    if args.camera is not None:
+        config["camera_index"] = args.camera
+
+    capture = open_camera(config)
+    tracker = PoseTracker(config, BASE_DIR)
+    extractor = FeatureExtractor(config)
+    sender = RitualOscSender(config["osc_host"], config["osc_port"])
+    show_window = bool(config["show_debug_window"]) and not args.no_window
+    last_frame = time.perf_counter()
+    fps = 0.0
+    frame_count = 0
+    started = time.perf_counter()
+
+    print(f"Sending eleven Ritual Engine channels to osc://{config['osc_host']}:{config['osc_port']}")
+    print("Press Q in the debug window or Ctrl-C to stop.")
+    try:
+        while True:
+            ok, frame = capture.read()
+            if not ok:
+                raise RuntimeError("Camera stopped returning frames")
+            if config.get("mirror", True):
+                frame = cv2.flip(frame, 1)
+            rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+            poses, raw_poses = tracker.detect(rgb)
+            now = time.perf_counter()
+            features, diagnostics = extractor.update(poses, now)
+            frame_count += 1
+            elapsed = now - started
+            fps = frame_count / elapsed if elapsed > 0 else 0.0
+            diagnostics.update({
+                "camera_fps": fps,
+                "frame_age_ms": (now - last_frame) * 1000.0,
+                "heartbeat": elapsed,
+            })
+            last_frame = now
+            sender.send(features, diagnostics)
+
+            if show_window:
+                cv2.imshow("Ritual Engine MediaPipe", draw_debug(frame, raw_poses, features, fps))
+                if cv2.waitKey(1) & 0xFF in (ord("q"), 27):
+                    break
+    finally:
+        tracker.close()
+        capture.release()
+        cv2.destroyAllWindows()
+
+
+if __name__ == "__main__":
+    main()
+

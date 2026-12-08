@@ -1,0 +1,14 @@
+{
+  "beat": {
+    "head_lock_mean": 0.9946347595043431,
+    "head_lock_max": 0.9997628804463662,
+    "torso_rhythm_mean": 0.9946347595043431,
+    "head_energy_mean": 0.38186069831470254
+  },
+  "flailing": {
+    "head_lock_mean": 0.19945115547998915,
+    "head_lock_max": 0.5250362492218899,
+    "torso_rhythm_mean": 0.258549084489369,
+    "head_energy_mean": 0.844915314509114
+  }
+}

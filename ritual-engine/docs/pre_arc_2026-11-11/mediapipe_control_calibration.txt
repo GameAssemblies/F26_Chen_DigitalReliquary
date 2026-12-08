@@ -1,0 +1,12 @@
+feature	stem	in_lo	in_hi	conf_min	on_th	off_th	attack_s	release_s	min_on_s	cooldown_s	level	quant_beats	fade_s
+presence	RE_01_Kick	0	1	0	0.5	0.3	0.15	0.6	0.1	0.3	1.0	4	0.05
+body_proximity	RE_02_Sub	0	1	0.3	0.55	0.4	0.2	0.8	0.3	1.0	1.0	4	0.05
+right_hand_speed	RE_03_Hats	0	1	0.3	0.35	0.2	0.05	0.6	0.3	0.5	1.0	1	0.05
+left_hand_raise_event	RE_04_Bell	0	1	0.3	0.5	0.1	0.0	0.5	0.8	0.2	1.0	0.5	0.05
+horizontal_body_position	RE_05_Grime_Lead	0	1	0.3	0.6	0.45	0.2	0.6	1.0	1.0	1.0	4	0.05
+torso_speed	RE_06_Melodic_Bass	0	1	0.3	0.3	0.18	0.1	0.8	1.0	1.0	1.0	4	0.05
+person_count	RE_07_Choir_Bass	0	1	0	0.45	0.3	0.3	1.5	2.0	2.0	1.0	8	0.05
+arm_span	RE_08_Choir_Pad	0	1	0.3	0.5	0.35	0.2	0.8	2.0	1.0	1.0	8	0.05
+group_closeness	RE_09_Choir_Base	0	1	0.3	0.5	0.35	0.3	1.2	2.0	2.0	1.0	8	0.05
+motion_irregularity	RE_10_Texture	0	1	0.3	0.4	0.25	0.2	1.0	1.0	1.0	1.0	4	0.05
+stillness_duration	RE_11_Atmosphere	0	1	0	0.3	0.1	0.2	1.5	3.0	2.0	1.0	8	0.05
